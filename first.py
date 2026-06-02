@@ -1,0 +1,6 @@
+print('hello, I am harshita and I am learning python')
+name = input("enter your name : ")
+print("hello " + name + ", Welcome to python programming!")
+age = input("enter your age : ")
+city = input("enter your city : ")
+print(f"My name is {name}, I am {age} years old and I live in {city}.")
